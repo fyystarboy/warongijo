@@ -1,0 +1,2172 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123d27">
+<title>Waroenk Ijo — Soto, Rawon & Es Degan | Kota Madiun</title>
+<meta name="description" content="Waroenk Ijo: Nasi Soto Daging, Nasi Rawon, dan Es Degan Aneka Rasa. Jln. Penataran, Patihan, Kota Madiun. Buka 06.00–16.30.">
+
+<link rel="icon" href="https://raw.githubusercontent.com/fyystarboy/blajarsekdek/main/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --green-950:#0b2818;
+  --green-900:#103720;
+  --green-800:#174b2c;
+  --green-700:#21643a;
+  --green-600:#2d8050;
+  --green-500:#43a567;
+  --green-100:#e9f4e9;
+  --green-50:#f5f9f2;
+  --gold:#d5ad58;
+  --cream:#fbfaf5;
+  --white:#fff;
+  --ink:#17271c;
+  --muted:#68766c;
+  --line:#e7ece5;
+  --radius:22px;
+  --radius-lg:30px;
+  --shadow-sm:0 5px 18px rgba(15,48,27,.06);
+  --shadow:0 14px 36px rgba(15,48,27,.10);
+  --shadow-lg:0 24px 60px rgba(15,48,27,.15);
+  --container:1180px;
+}
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:90px;
+}
+
+body {
+  font-family:"DM Sans",sans-serif;
+  color:var(--ink);
+  background:var(--cream);
+  line-height:1.65;
+  overflow-x:hidden;
+}
+
+body,button,a {
+  -webkit-tap-highlight-color:transparent;
+}
+
+img {
+  display:block;
+  max-width:100%;
+}
+
+a {
+  text-decoration:none;
+  color:inherit;
+}
+
+button {
+  font:inherit;
+  cursor:pointer;
+}
+
+.container {
+  width:min(var(--container),calc(100% - 48px));
+  margin-inline:auto;
+}
+
+h1,h2,h3 {
+  font-family:"Playfair Display",serif;
+}
+
+/* BACKGROUND */
+
+.ambient {
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:-1;
+  overflow:hidden;
+}
+
+.ambient span {
+  position:absolute;
+  width:340px;
+  aspect-ratio:1;
+  border-radius:50%;
+  filter:blur(85px);
+  opacity:.20;
+}
+
+.ambient span:nth-child(1) {
+  background:#b6d78d;
+  top:-150px;
+  left:-100px;
+}
+
+.ambient span:nth-child(2) {
+  background:#8ec9a1;
+  right:-140px;
+  top:38%;
+}
+
+.ambient span:nth-child(3) {
+  background:#e8d49d;
+  left:35%;
+  bottom:-190px;
+}
+
+/* HEADER */
+
+.site-header {
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:rgba(251,250,245,.88);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid transparent;
+  transition:box-shadow .25s,border-color .25s;
+}
+
+.site-header.scrolled {
+  border-color:var(--line);
+  box-shadow:0 5px 24px rgba(15,48,27,.07);
+}
+
+.nav {
+  min-height:82px;
+  display:flex;
+  align-items:center;
+  gap:24px;
+}
+
+.brand {
+  display:inline-flex;
+  align-items:center;
+  gap:11px;
+  flex:none;
+  font-family:"Playfair Display",serif;
+  font-size:1.55rem;
+  font-weight:800;
+  color:var(--green-900);
+  letter-spacing:-.7px;
+}
+
+.brand img {
+  width:48px;
+  height:48px;
+  object-fit:contain;
+  background:white;
+  padding:4px;
+  border-radius:14px;
+  box-shadow:var(--shadow-sm);
+}
+
+.brand em {
+  font-style:normal;
+  color:var(--green-500);
+}
+
+.nav-links {
+  margin-left:auto;
+  display:flex;
+  align-items:center;
+  gap:5px;
+  list-style:none;
+}
+
+.nav-links a {
+  display:block;
+  padding:10px 15px;
+  border-radius:999px;
+  font-size:.9rem;
+  font-weight:700;
+  color:#405448;
+  transition:background .2s,color .2s;
+}
+
+.nav-links a:hover {
+  background:var(--green-100);
+  color:var(--green-800);
+}
+
+.nav-links .nav-cta {
+  background:var(--green-900);
+  color:white;
+  padding-inline:19px;
+}
+
+.nav-links .nav-cta:hover {
+  background:var(--green-600);
+  color:white;
+}
+
+.menu-toggle {
+  display:none;
+  margin-left:auto;
+  width:44px;
+  height:44px;
+  border:1px solid var(--line);
+  border-radius:13px;
+  background:white;
+  color:var(--green-900);
+  font-size:1.35rem;
+}
+
+/* HERO */
+
+.hero {
+  padding-top:28px;
+}
+
+.hero-frame {
+  position:relative;
+  overflow:hidden;
+  border-radius:var(--radius-lg);
+  background:#d8edb7;
+  box-shadow:var(--shadow-lg);
+}
+
+.slides {
+  display:flex;
+  transition:transform .65s cubic-bezier(.2,.7,.2,1);
+}
+
+.slide {
+  flex:0 0 100%;
+  aspect-ratio:2.34/1;
+  display:grid;
+  place-items:center;
+}
+
+.slide img {
+  width:100%;
+  height:100%;
+  object-fit:contain;
+}
+
+.carousel-btn {
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  width:44px;
+  height:44px;
+  border:0;
+  border-radius:50%;
+  background:rgba(255,255,255,.94);
+  color:var(--green-900);
+  font-size:1.5rem;
+  display:grid;
+  place-items:center;
+  box-shadow:var(--shadow-sm);
+}
+
+.carousel-btn.prev {
+  left:16px;
+}
+
+.carousel-btn.next {
+  right:16px;
+}
+
+.dots {
+  position:absolute;
+  left:50%;
+  bottom:15px;
+  transform:translateX(-50%);
+  display:flex;
+  gap:7px;
+}
+
+.dot {
+  width:9px;
+  height:9px;
+  border:0;
+  border-radius:20px;
+  background:rgba(255,255,255,.65);
+  transition:width .25s;
+}
+
+.dot.active {
+  width:27px;
+  background:white;
+}
+
+/* QUICK INFORMATION */
+
+.quick-grid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px;
+  margin:24px 0 4px;
+}
+
+.quick-card {
+  display:flex;
+  align-items:center;
+  gap:15px;
+  padding:20px;
+  background:white;
+  border:1px solid var(--line);
+  border-radius:20px;
+  box-shadow:var(--shadow-sm);
+  transition:transform .25s,box-shadow .25s;
+}
+
+.quick-card:hover {
+  transform:translateY(-4px);
+  box-shadow:var(--shadow);
+}
+
+.quick-icon {
+  width:48px;
+  height:48px;
+  flex:none;
+  display:grid;
+  place-items:center;
+  border-radius:15px;
+  background:var(--green-100);
+  font-size:1.45rem;
+}
+
+.quick-card h3 {
+  font:800 .95rem "DM Sans",sans-serif;
+  color:var(--green-800);
+}
+
+.quick-card p {
+  font-size:.82rem;
+  color:var(--muted);
+  line-height:1.5;
+  margin-top:3px;
+}
+
+/* SECTION */
+
+.section {
+  padding:84px 0 10px;
+}
+
+.section-heading {
+  text-align:center;
+  max-width:690px;
+  margin:0 auto 38px;
+}
+
+.eyebrow {
+  display:inline-block;
+  padding:7px 15px;
+  border:1px solid #d7e8d4;
+  border-radius:999px;
+  background:var(--green-100);
+  color:var(--green-800);
+  font-size:.72rem;
+  font-weight:800;
+  letter-spacing:1.6px;
+  text-transform:uppercase;
+  margin-bottom:13px;
+}
+
+.section-heading h2 {
+  font-size:clamp(2rem,4vw,2.8rem);
+  line-height:1.18;
+  letter-spacing:-.7px;
+}
+
+.section-heading h2 em {
+  font-style:normal;
+  color:var(--green-600);
+}
+
+.section-heading p {
+  max-width:590px;
+  margin:12px auto 0;
+  color:var(--muted);
+  font-size:.94rem;
+}
+
+/* MENU GRID */
+
+.menu-grid {
+  display:grid;
+  gap:22px;
+}
+
+.food-grid {
+  grid-template-columns:repeat(4,minmax(0,1fr));
+}
+
+.degan-grid {
+  grid-template-columns:repeat(3,minmax(0,1fr));
+}
+
+.drink-grid {
+  grid-template-columns:repeat(6,minmax(0,1fr));
+}
+
+.menu-card {
+  min-width:0;
+  overflow:hidden;
+  border:1px solid rgba(20,60,35,.08);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow-sm);
+  transition:transform .28s,box-shadow .28s;
+  cursor:pointer;
+}
+
+.menu-card:hover {
+  transform:translateY(-7px);
+  box-shadow:var(--shadow-lg);
+}
+
+.menu-card:focus-visible {
+  outline:3px solid var(--green-500);
+  outline-offset:3px;
+}
+
+/* FOOD */
+
+.food-card {
+  background:linear-gradient(145deg,#e9d6ad,#f5e9ce);
+}
+
+.food-card:nth-child(2) {
+  background:linear-gradient(145deg,#f2c2a7,#f8dfcf);
+}
+
+.food-card:nth-child(3) {
+  background:linear-gradient(145deg,#9b8264,#c7ad8b);
+}
+
+.food-card:nth-child(4) {
+  background:linear-gradient(145deg,#d9b78d,#f0d9b7);
+}
+
+.food-photo {
+  height:205px;
+  padding:15px;
+  display:grid;
+  place-items:center;
+}
+
+.food-photo img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:15px;
+  box-shadow:0 8px 18px #0002;
+  transition:transform .4s;
+}
+
+.menu-card:hover .food-photo img {
+  transform:scale(1.035);
+}
+
+/* DEGAN */
+
+.degan-card {
+  background:linear-gradient(145deg,#e5f1df,#b9dcb6);
+}
+
+.degan-card:nth-child(3n+2) {
+  background:linear-gradient(145deg,#f1e2d8,#d6b9a8);
+}
+
+.degan-card:nth-child(3n) {
+  background:linear-gradient(145deg,#f6e6c6,#e9d28c);
+}
+
+.degan-photo {
+  width:100%;
+  height:250px;
+  padding:15px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+}
+
+.degan-photo img {
+  display:block;
+  width:100%;
+  height:100%;
+  max-width:100%;
+  max-height:100%;
+  object-fit:contain!important;
+  object-position:center center;
+  padding:5px;
+  filter:drop-shadow(0 9px 10px #0002);
+  transition:transform .35s ease,filter .35s ease;
+}
+
+.degan-card:hover .degan-photo img {
+  transform:scale(1.03);
+  filter:drop-shadow(0 12px 13px #0003);
+}
+
+/* DRINK - GAMBAR MINUMAN BARU */
+
+.drink-card {
+  background:linear-gradient(145deg,#e8f0e8,#d4e6d6);
+}
+
+.drink-card:nth-child(3n+2) {
+  background:linear-gradient(145deg,#f7e7ca,#eed1a1);
+}
+
+.drink-card:nth-child(3n) {
+  background:linear-gradient(145deg,#e3eaf0,#c8dce9);
+}
+
+/* Area gambar minuman */
+
+.drink-photo {
+  width:100%;
+  height:155px;
+  padding:12px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+}
+
+.drink-photo img {
+  display:block;
+  width:100%;
+  height:100%;
+  max-width:100%;
+  max-height:100%;
+  object-fit:contain;
+  object-position:center;
+  filter:drop-shadow(0 8px 9px #0002);
+  transition:transform .35s ease,filter .35s ease;
+}
+
+.drink-card:hover .drink-photo img {
+  transform:scale(1.05);
+  filter:drop-shadow(0 11px 12px #0003);
+}
+
+/* CARD CONTENT */
+
+.card-content {
+  background:rgba(255,255,255,.96);
+  padding:18px;
+}
+
+.card-content h3 {
+  font-size:1.12rem;
+  line-height:1.3;
+  margin-bottom:6px;
+}
+
+.description {
+  font-size:.81rem;
+  color:var(--muted);
+  line-height:1.55;
+  min-height:52px;
+}
+
+.price {
+  display:inline-flex;
+  margin-top:12px;
+  padding:7px 15px;
+  border-radius:999px;
+  background:var(--green-900);
+  color:white;
+  font-size:.88rem;
+  font-weight:800;
+}
+
+.card-foot {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-top:13px;
+  padding-top:11px;
+  border-top:1px dashed var(--line);
+  font-size:.72rem;
+  font-weight:800;
+  color:var(--green-700);
+}
+
+.card-arrow {
+  width:28px;
+  height:28px;
+  display:grid;
+  place-items:center;
+  border-radius:50%;
+  background:var(--green-100);
+  font-size:.9rem;
+}
+
+/* DEGAN CONTENT */
+
+.degan-card .card-content {
+  text-align:center;
+  position:relative;
+  background:rgba(255,255,255,.97);
+  min-height:124px;
+}
+
+.degan-card .card-content h3 {
+  font-size:1.1rem;
+}
+
+.subtext {
+  font-size:.76rem;
+  color:var(--muted);
+}
+
+.price-options {
+  display:flex;
+  justify-content:center;
+  gap:8px;
+  flex-wrap:wrap;
+  margin-top:13px;
+}
+
+.price-chip {
+  padding:7px 10px;
+  border:1px solid #e5ece3;
+  border-radius:999px;
+  background:#f8fbf6;
+  font-size:.73rem;
+  font-weight:800;
+  color:var(--green-800);
+}
+
+.degan-card .card-foot {
+  justify-content:center;
+  border:0;
+  padding-top:10px;
+  margin-top:5px;
+}
+
+/* DRINK CONTENT */
+
+.drink-card .card-content {
+  text-align:center;
+  padding:15px 12px;
+}
+
+.drink-card .card-content h3 {
+  font:800 .88rem "DM Sans",sans-serif;
+  min-height:42px;
+}
+
+.drink-card .price {
+  margin-top:7px;
+  font-size:.82rem;
+}
+
+/* INFORMATION */
+
+.information {
+  margin-top:80px;
+  padding:80px 0 76px;
+  background:linear-gradient(145deg,#edf5e8,#f8f8ef);
+  border-radius:42px 42px 0 0;
+}
+
+.info-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:24px;
+  align-items:stretch;
+}
+
+.panel {
+  background:white;
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:28px;
+  box-shadow:var(--shadow-sm);
+  position:relative;
+  overflow:hidden;
+}
+
+.panel:before {
+  content:"";
+  position:absolute;
+  inset:0 0 auto;
+  height:4px;
+  background:linear-gradient(90deg,var(--green-600),var(--gold));
+}
+
+.panel h3 {
+  font-size:1.35rem;
+  margin-bottom:5px;
+}
+
+.panel-hint {
+  font-size:.85rem;
+  color:var(--muted);
+  margin-bottom:18px;
+}
+
+.info-list {
+  display:grid;
+  gap:11px;
+}
+
+.info-item {
+  display:flex;
+  gap:13px;
+  align-items:flex-start;
+  padding:13px;
+  background:var(--green-50);
+  border:1px solid var(--line);
+  border-radius:15px;
+}
+
+.info-icon {
+  width:40px;
+  height:40px;
+  flex:none;
+  display:grid;
+  place-items:center;
+  background:white;
+  border-radius:12px;
+  font-size:1.2rem;
+}
+
+.info-item b {
+  display:block;
+  font-size:.86rem;
+  margin-bottom:2px;
+}
+
+.info-item span {
+  display:block;
+  color:var(--muted);
+  font-size:.79rem;
+  line-height:1.5;
+}
+
+.contact-label {
+  margin:23px 0 11px;
+  font-size:.75rem;
+  font-weight:800;
+  letter-spacing:1.3px;
+  color:var(--muted);
+  text-transform:uppercase;
+}
+
+.wa-button {
+  width:100%;
+  display:flex;
+  align-items:center;
+  gap:13px;
+  padding:14px 16px;
+  margin-top:10px;
+  border:0;
+  border-radius:15px;
+  color:white;
+  text-align:left;
+  box-shadow:var(--shadow-sm);
+  transition:transform .2s,box-shadow .2s;
+}
+
+.wa-button:hover {
+  transform:translateY(-3px);
+  box-shadow:var(--shadow);
+}
+
+.wa-button.primary {
+  background:linear-gradient(120deg,#168d68,#25b96c);
+}
+
+.wa-button.secondary {
+  background:linear-gradient(120deg,#075c52,#138879);
+}
+
+.wa-icon {
+  width:42px;
+  height:42px;
+  flex:none;
+  display:grid;
+  place-items:center;
+  border-radius:50%;
+  background:#ffffff30;
+  font-size:1.25rem;
+}
+
+.wa-button b {
+  display:block;
+  font-size:.91rem;
+}
+
+.wa-button small {
+  display:block;
+  opacity:.88;
+  font-size:.75rem;
+}
+
+.order-note {
+  margin-top:13px;
+  padding:12px 14px;
+  border:1px solid #f0e2b9;
+  border-radius:13px;
+  background:#fff9e9;
+  color:#806a32;
+  font-size:.77rem;
+}
+
+/* FOOTER */
+
+footer {
+  background:var(--green-950);
+  color:#e5f0e5;
+}
+
+.footer-grid {
+  display:grid;
+  grid-template-columns:1.3fr 1fr 1fr;
+  gap:35px;
+  padding:55px 0 38px;
+}
+
+.footer-brand {
+  color:white;
+}
+
+.footer-grid p {
+  margin-top:13px;
+  color:#b5cbb8;
+  font-size:.84rem;
+  line-height:1.8;
+}
+
+.footer-grid h4 {
+  font:700 1.1rem "Playfair Display",serif;
+  color:white;
+  margin-bottom:12px;
+}
+
+.footer-grid ul {
+  list-style:none;
+}
+
+.footer-grid li {
+  font-size:.82rem;
+  line-height:2.15;
+  color:#b5cbb8;
+}
+
+.footer-grid li a:hover {
+  color:white;
+}
+
+.copyright {
+  padding:18px 20px;
+  text-align:center;
+  border-top:1px solid #ffffff1a;
+  color:#9eb6a2;
+  font-size:.75rem;
+}
+
+.floating-wa {
+  position:fixed;
+  right:22px;
+  bottom:22px;
+  z-index:90;
+  width:57px;
+  height:57px;
+  display:grid;
+  place-items:center;
+  border-radius:50%;
+  background:#20bd69;
+  color:white;
+  font-size:1.65rem;
+  box-shadow:0 9px 25px #159c5b55;
+  transition:transform .2s;
+}
+
+.floating-wa:hover {
+  transform:scale(1.08);
+}
+
+/* SCROLL REVEAL */
+
+.reveal {
+  opacity:0;
+  transform:translateY(24px);
+  transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1);
+}
+
+.reveal.visible {
+  opacity:1;
+  transform:translateY(0);
+}
+
+.reveal.delay-1 {
+  transition-delay:.08s;
+}
+
+.reveal.delay-2 {
+  transition-delay:.16s;
+}
+
+.reveal.delay-3 {
+  transition-delay:.24s;
+}
+
+.reveal.delay-4 {
+  transition-delay:.32s;
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    scroll-behavior:auto!important;
+    animation-duration:.01ms!important;
+    transition-duration:.01ms!important;
+  }
+
+  .reveal {
+    opacity:1;
+    transform:none;
+  }
+}
+
+/* TABLET */
+
+@media(max-width:1050px) {
+  .food-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+
+  .degan-grid {
+    grid-template-columns:repeat(3,minmax(0,1fr));
+  }
+
+  .drink-grid {
+    grid-template-columns:repeat(3,minmax(0,1fr));
+  }
+
+  .food-photo {
+    height:225px;
+  }
+}
+
+/* MOBILE */
+
+@media(max-width:760px) {
+  .container {
+    width:min(100% - 32px,var(--container));
+  }
+
+  .nav {
+    min-height:70px;
+  }
+
+  .brand {
+    font-size:1.35rem;
+  }
+
+  .brand img {
+    width:42px;
+    height:42px;
+  }
+
+  .menu-toggle {
+    display:grid;
+    place-items:center;
+  }
+
+  .nav-links {
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    right:0;
+    margin:0;
+    padding:12px 16px 17px;
+    background:var(--cream);
+    border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    flex-direction:column;
+    align-items:stretch;
+    gap:4px;
+  }
+
+  .nav-links.open {
+    display:flex;
+  }
+
+  .nav-links a {
+    padding:12px 14px;
+  }
+
+  .nav-links .nav-cta {
+    text-align:center;
+    margin-top:4px;
+  }
+
+  .hero {
+    padding-top:17px;
+  }
+
+  .hero-frame {
+    border-radius:20px;
+  }
+
+  .slide {
+    aspect-ratio:1.55/1;
+  }
+
+  .slide img {
+    object-fit:contain;
+  }
+
+  .carousel-btn {
+    width:36px;
+    height:36px;
+    font-size:1.2rem;
+  }
+
+  .carousel-btn.prev {
+    left:9px;
+  }
+
+  .carousel-btn.next {
+    right:9px;
+  }
+
+  .dots {
+    bottom:9px;
+  }
+
+  .quick-grid {
+    grid-template-columns:1fr;
+    gap:10px;
+    margin-top:17px;
+  }
+
+  .quick-card {
+    padding:14px 16px;
+  }
+
+  .quick-icon {
+    width:43px;
+    height:43px;
+  }
+
+  .section {
+    padding-top:65px;
+  }
+
+  .section-heading {
+    margin-bottom:27px;
+  }
+
+  .section-heading p {
+    font-size:.88rem;
+  }
+
+  .food-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:13px;
+  }
+
+  .degan-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:13px;
+  }
+
+  .drink-grid {
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:11px;
+  }
+
+  .food-photo {
+    height:clamp(130px,34vw,205px);
+    padding:9px;
+  }
+
+  .card-content {
+    padding:13px;
+  }
+
+  .card-content h3 {
+    font-size:1rem;
+  }
+
+  .description {
+    font-size:.75rem;
+    min-height:0;
+  }
+
+  .price {
+    font-size:.78rem;
+    padding:6px 11px;
+  }
+
+  .degan-photo {
+    height:220px;
+    padding:12px;
+  }
+
+  .degan-photo img {
+    width:100%;
+    height:100%;
+    object-fit:contain!important;
+    object-position:center;
+  }
+
+  .degan-card .card-content h3 {
+    font-size:.95rem;
+  }
+
+  .price-chip {
+    font-size:.67rem;
+    padding:6px 8px;
+  }
+
+  /* GAMBAR MINUMAN DI HP */
+
+  .drink-photo {
+    height:140px;
+    padding:9px;
+  }
+
+  .drink-photo img {
+    width:100%;
+    height:100%;
+    object-fit:contain;
+  }
+
+  .drink-card .card-content {
+    padding:12px 8px;
+  }
+
+  .drink-card .card-content h3 {
+    font-size:.78rem;
+    min-height:42px;
+  }
+
+  .information {
+    margin-top:60px;
+    padding:65px 0 55px;
+    border-radius:28px 28px 0 0;
+  }
+
+  .info-grid {
+    grid-template-columns:1fr;
+    gap:16px;
+  }
+
+  .panel {
+    padding:22px 18px;
+  }
+
+  .footer-grid {
+    grid-template-columns:1fr;
+    gap:25px;
+    padding:42px 0 28px;
+  }
+
+  .floating-wa {
+    width:52px;
+    height:52px;
+    right:15px;
+    bottom:15px;
+  }
+}
+
+/* HP KECIL */
+
+@media(max-width:390px) {
+  .container {
+    width:calc(100% - 24px);
+  }
+
+  .food-grid,.degan-grid {
+    gap:10px;
+  }
+
+  .card-content {
+    padding:11px;
+  }
+
+  .food-photo {
+    height:128px;
+  }
+
+  .degan-photo {
+    height:200px;
+    padding:10px;
+  }
+
+  .degan-photo img {
+    width:100%;
+    height:100%;
+    object-fit:contain!important;
+  }
+
+  .drink-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+
+  .drink-photo {
+    height:155px;
+  }
+
+  .section-heading h2 {
+    font-size:1.85rem;
+  }
+
+  .card-foot {
+    font-size:.65rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="ambient" aria-hidden="true">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+<!-- HEADER -->
+
+<header class="site-header" id="top">
+  <nav class="container nav" aria-label="Navigasi utama">
+
+    <a class="brand" href="#top">
+      <img src="https://raw.githubusercontent.com/fyystarboy/blajarsekdek/main/logo.png" alt="Logo Waroenk Ijo">
+      <span>Waroenk<em>Ijo</em></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi" aria-expanded="false">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#top">Beranda</a></li>
+      <li><a href="#makanan">Menu Makanan</a></li>
+      <li><a href="#degan">Es Degan</a></li>
+      <li><a href="#informasi">Informasi</a></li>
+      <li><a class="nav-cta" href="#kontak">Pesan via WhatsApp</a></li>
+    </ul>
+
+  </nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<div class="container hero">
+
+  <div class="hero-frame" id="carousel" aria-label="Banner Waroenk Ijo">
+
+    <div class="slides" id="slides">
+
+      <div class="slide">
+        <img src="https://raw.githubusercontent.com/fyystarboy/blajarsekdek/main/Banner%20Waroenk%20Ijo.png" alt="Banner Waroenk Ijo">
+      </div>
+
+      <div class="slide">
+        <img src="https://raw.githubusercontent.com/fyystarboy/blajarsekdek/main/Poster%20Menu%20Tropis%20Hijau%20Cerah.png" alt="Poster menu Waroenk Ijo">
+      </div>
+
+    </div>
+
+    <button class="carousel-btn prev" id="prevSlide" aria-label="Banner sebelumnya">‹</button>
+    <button class="carousel-btn next" id="nextSlide" aria-label="Banner berikutnya">›</button>
+
+    <div class="dots" id="dots" aria-label="Pilih banner"></div>
+
+  </div>
+
+  <div class="quick-grid">
+
+    <article class="quick-card reveal">
+      <div class="quick-icon">📍</div>
+      <div>
+        <h3>Lokasi Kami</h3>
+        <p>Jln. Penataran, Kel. Patihan, Kota Madiun</p>
+      </div>
+    </article>
+
+    <article class="quick-card reveal delay-1">
+      <div class="quick-icon">⏰</div>
+      <div>
+        <h3>Jam Buka</h3>
+        <p>Setiap hari · 06.00–16.30 WIB</p>
+      </div>
+    </article>
+
+    <article class="quick-card reveal delay-2">
+      <div class="quick-icon">🌿</div>
+      <div>
+        <h3>Andalan Kami</h3>
+        <p>Nasi Soto, Rawon & Es Degan Aneka Rasa</p>
+      </div>
+    </article>
+
+  </div>
+</div>
+
+<!-- MENU MAKANAN -->
+
+<section class="section container" id="makanan">
+
+  <div class="section-heading reveal">
+    <span class="eyebrow">Menu Utama</span>
+    <h2>Soto Daging & <em>Rawon</em> Khas Jawa Timur</h2>
+    <p>Daging sapi pilihan, kuah rempah yang kaya rasa, disajikan hangat dengan nasi pulen. Pilih menu untuk memulai pemesanan.</p>
+  </div>
+
+  <div class="menu-grid food-grid" id="foodGrid"></div>
+
+</section>
+
+<!-- MENU DEGAN -->
+
+<section class="section container" id="degan">
+
+  <div class="section-heading reveal">
+    <span class="eyebrow">Segarnya Setiap Hari</span>
+    <h2>Es Degan <em>Aneka Rasa</em> 🥥</h2>
+    <p>Kelapa muda segar dengan pilihan rasa favorit. Tersedia dalam ukuran gelas dan cup.</p>
+  </div>
+
+  <div class="menu-grid degan-grid" id="deganGrid"></div>
+
+  <!-- MENU MINUMAN -->
+
+  <div class="section-heading reveal" style="margin-top:72px;margin-bottom:30px">
+
+    <span class="eyebrow">Minuman</span>
+    <h2> <em>Teh, Jeruk & Kopi</em></h2>
+
+    <p>
+      Pilihan minuman hangat dan dingin untuk menemani hidangan Anda.
+    </p>
+
+  </div>
+
+  <div class="menu-grid drink-grid" id="drinkGrid"></div>
+
+</section>
+
+<!-- INFORMASI DAN PEMESANAN -->
+
+<section class="information" id="informasi">
+
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <span class="eyebrow">Pemesanan</span>
+      <h2>Informasi & <em>Pesan via WhatsApp</em></h2>
+      <p>Pilih kontak pemesanan di bawah. Kami siap melayani dengan ramah!</p>
+    </div>
+
+    <div class="info-grid">
+
+      <article class="panel reveal">
+
+        <h3>📌 Informasi Waroenk Ijo</h3>
+
+        <p class="panel-hint">
+          Kunjungi warung kami atau pesan langsung melalui WhatsApp.
+        </p>
+
+        <div class="info-list">
+
+          <div class="info-item">
+            <div class="info-icon">📍</div>
+            <div>
+              <b>Alamat</b>
+              <span>Jln. Penataran, Kelurahan Patihan, Kota Madiun, Jawa Timur</span>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">⏰</div>
+            <div>
+              <b>Jam Buka</b>
+              <span>Setiap hari, 06.00–16.30 WIB</span>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">🍲</div>
+            <div>
+              <b>Menu Andalan</b>
+              <span>Nasi Soto Daging, Nasi Rawon, dan Es Degan Aneka Rasa</span>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">💰</div>
+            <div>
+              <b>Kisaran Harga</b>
+              <span>Makanan Rp10.000–Rp15.000 · Minuman Rp3.000–Rp8.000</span>
+            </div>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- KONTAK PEMESANAN -->
+
+      <article class="panel reveal delay-2" id="kontak">
+
+        <h3>💬 Hubungi Kami</h3>
+
+        <p class="panel-hint">
+          Pilih salah satu kontak untuk melanjutkan pemesanan.
+        </p>
+
+        <div class="contact-label">Kontak Pemesanan</div>
+
+        <button class="wa-button primary"
+          type="button"
+          data-phone="6282132193885"
+          data-name="Jarwati (Watik)">
+
+          <span class="wa-icon">👩</span>
+
+          <span>
+            <b>Chat Jarwati (Watik)</b>
+            <small>+62 821-3219-3885</small>
+          </span>
+
+        </button>
+
+        <button class="wa-button secondary"
+          type="button"
+          data-phone="6282139897632"
+          data-name="Darminto">
+
+          <span class="wa-icon">👨</span>
+
+          <span>
+            <b>Chat Darminto</b>
+            <small>+62 821-3989-7632</small>
+          </span>
+
+        </button>
+
+        <p class="order-note">
+          💡 Klik salah satu kontak untuk memulai chat WhatsApp dan sampaikan pesanan Anda langsung kepada kami.
+        </p>
+
+      </article>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <div class="container footer-grid">
+
+    <div>
+
+      <a class="brand footer-brand" href="#top">
+
+        <img src="https://raw.githubusercontent.com/fyystarboy/blajarsekdek/main/logo.png" alt="Logo Waroenk Ijo">
+
+        <span>Waroenk<em>Ijo</em></span>
+
+      </a>
+
+      <p>
+        Warung makan dengan nasi soto daging, rawon, dan es degan aneka rasa yang segar. Rasanya juara, harganya bersahabat! 💚
+      </p>
+
+    </div>
+
+    <div>
+
+      <h4>Navigasi</h4>
+
+      <ul>
+        <li><a href="#top">Beranda</a></li>
+        <li><a href="#makanan">Menu Makanan</a></li>
+        <li><a href="#degan">Es Degan</a></li>
+        <li><a href="#informasi">Informasi & Pemesanan</a></li>
+      </ul>
+
+    </div>
+
+    <div>
+
+      <h4>Kontak</h4>
+
+      <ul>
+        <li>📍 Jln. Penataran, Patihan, Kota Madiun</li>
+        <li>⏰ 06.00–16.30 WIB</li>
+        <li>
+          👩 <a href="https://wa.me/6282132193885" target="_blank" rel="noopener">Jarwati — 0821-3219-3885</a>
+        </li>
+        <li>
+          👨 <a href="https://wa.me/6282139897632" target="_blank" rel="noopener">Darminto — 0821-3989-7632</a>
+        </li>
+      </ul>
+
+    </div>
+
+  </div>
+
+  <p class="copyright">
+    © 2026 Waroenk Ijo — Soto • Rawon • Es Degan. Dibuat dengan 💚 di Madiun.
+  </p>
+
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+
+<a class="floating-wa"
+   href="https://wa.me/6282132193885?text=Halo%20Waroenk%20Ijo%20%F0%9F%91%8B"
+   target="_blank"
+   rel="noopener"
+   aria-label="Chat Waroenk Ijo melalui WhatsApp">
+   💬
+</a>
+
+<script>
+
+/* BASE URL GAMBAR */
+
+const GH =
+"https://raw.githubusercontent.com/fyystarboy/blajarsekdek/main/";
+
+/* FORMAT HARGA */
+
+const formatRupiah = value =>
+"Rp " + value.toLocaleString("id-ID");
+
+/* MENU MAKANAN */
+
+const foods = [
+
+  {
+    name:"Nasi Soto Daging",
+    price:10000,
+    img:GH+"soto.png",
+    desc:"Nasi dengan kuah soto bening gurih, daging sapi empuk, bawang goreng, dan daun bawang."
+  },
+
+  {
+    name:"Nasi Soto Spesial",
+    price:13000,
+    img:GH+"soto.png",
+    desc:"Porsi lebih lengkap dengan daging, jeroan pilihan, sambal, dan kerupuk."
+  },
+
+  {
+    name:"Nasi Rawon",
+    price:12000,
+    img:GH+"rawon.png",
+    desc:"Rawon kuah hitam kluwek khas Jawa Timur, daging sapi, tauge, dan sambal."
+  },
+
+  {
+    name:"Nasi Pecel Rawon",
+    price:15000,
+    img:GH+"rawon.png",
+    desc:"Perpaduan nasi rawon, pecel sayur, dan sambal kacang. Wajib dicoba!"
+  }
+
+];
+
+/* MENU ES DEGAN */
+
+const degans = [
+
+  {
+    name:"Original",
+    img:"Degan%20Original.png",
+    glass:6000,
+    cup:7000
+  },
+
+  {
+    name:"Gula Aren",
+    img:"Degan%20Rasa%20Gula%20Aren.png",
+    glass:7000,
+    cup:8000
+  },
+
+  {
+    name:"Cocopandan",
+    img:"Degan%20Rasa%20Cocopandan.png",
+    glass:7000,
+    cup:8000
+  },
+
+  {
+    name:"Leci",
+    img:"Degan%20Rasa%20Leci.png",
+    glass:7000,
+    cup:8000
+  },
+
+  {
+    name:"Melon",
+    img:"Degan%20Rasa%20Melon.png",
+    glass:7000,
+    cup:8000
+  },
+
+  {
+    name:"Strawberry",
+    img:"Degan%20Rasa%20Strawberry.png",
+    glass:7000,
+    cup:8000
+  },
+
+  {
+    name:"Susu",
+    img:"Degan%20Rasa%20Susu.png",
+    glass:7000,
+    cup:8000
+  },
+
+  {
+    name:"Madu",
+    img:"Degan%20Rasa%20Madu.png",
+    glass:7000,
+    cup:8000
+  },
+
+  {
+    name:"Jeruk",
+    img:"Degan%20rasa%20Jeruk.png",
+    glass:7000,
+    cup:8000
+  }
+
+];
+
+/* MENU MINUMAN + LINK GAMBAR */
+
+const drinks = [
+
+  {
+    name:"Teh Hangat",
+    price:3000,
+    img:GH+"Teh_hangat-removebg-preview.png"
+  },
+
+  {
+    name:"Es Teh",
+    price:3000,
+    img:GH+"Es%20teh.png"
+  },
+
+  {
+    name:"Jeruk Hangat",
+    price:4000,
+    img:GH+"jeruk%20hangat.png"
+  },
+
+  {
+    name:"Es Jeruk",
+    price:4000,
+    img:GH+"es-jeruk-manis.png"
+  },
+
+  {
+    name:"Kopi Cangkir",
+    price:3000,
+    img:GH+"Kopi%20Cangkir.png"
+  },
+
+  {
+    name:"Kopi Gelas",
+    price:4000,
+    img:GH+"Kopi%20Gelas.png"
+  }
+
+];
+
+/* MENU KLIK MENUJU KONTAK PEMESANAN */
+
+function selectMenu(name,price) {
+
+  const contact = document.getElementById("kontak");
+
+  contact.scrollIntoView({
+    behavior:"smooth",
+    block:"center"
+  });
+
+}
+
+/* FUNGSI RENDER MENU */
+
+function renderMenus() {
+
+  /* MAKANAN */
+
+  document.getElementById("foodGrid").innerHTML =
+
+    foods.map((item,index) => `
+
+      <article
+        class="menu-card food-card reveal"
+        style="transition-delay:${(index%4)*65}ms"
+        tabindex="0"
+        role="button"
+        aria-label="Pesan ${item.name}"
+        data-name="${item.name}"
+        data-price="${formatRupiah(item.price)}">
+
+        <div class="food-photo">
+
+          <img
+            src="${item.img}"
+            alt="${item.name}"
+            loading="lazy"
+            onerror="this.style.opacity='.25';this.alt='Foto menu belum tersedia'">
+
+        </div>
+
+        <div class="card-content">
+
+          <h3>${item.name}</h3>
+
+          <p class="description">
+            ${item.desc}
+          </p>
+
+          <span class="price">
+            ${formatRupiah(item.price)}
+          </span>
+
+          <div class="card-foot">
+            <span>PESAN SEKARANG</span>
+            <span class="card-arrow">→</span>
+          </div>
+
+        </div>
+
+      </article>
+
+    `).join("");
+
+
+  /* ES DEGAN */
+
+  document.getElementById("deganGrid").innerHTML =
+
+    degans.map((item,index) => `
+
+      <article
+        class="menu-card degan-card reveal"
+        style="transition-delay:${(index%3)*55}ms"
+        tabindex="0"
+        role="button"
+        aria-label="Pesan es degan ${item.name}"
+        data-name="Es Degan ${item.name}"
+        data-price="Gelas ${formatRupiah(item.glass)} / Cup ${formatRupiah(item.cup)}">
+
+        <div class="degan-photo">
+
+          <img
+            src="${GH+item.img}"
+            alt="Es Degan ${item.name}"
+            loading="lazy"
+            onerror="this.style.opacity='.2';this.alt='Foto es degan belum tersedia'">
+
+        </div>
+
+        <div class="card-content">
+
+          <h3>Es Degan ${item.name}</h3>
+
+          <p class="subtext">
+            Kelapa muda segar
+          </p>
+
+          <div class="price-options">
+
+            <span class="price-chip">
+              Gelas ${formatRupiah(item.glass)}
+            </span>
+
+            <span class="price-chip">
+              Cup ${formatRupiah(item.cup)}
+            </span>
+
+          </div>
+
+          <div class="card-foot">
+            <span>PESAN SEKARANG</span>
+          </div>
+
+        </div>
+
+      </article>
+
+    `).join("");
+
+
+  /* MINUMAN DENGAN GAMBAR */
+
+  document.getElementById("drinkGrid").innerHTML =
+
+    drinks.map(item => `
+
+      <article
+        class="menu-card drink-card reveal"
+        tabindex="0"
+        role="button"
+        aria-label="Pesan ${item.name}"
+        data-name="${item.name}"
+        data-price="${formatRupiah(item.price)}">
+
+        <div class="drink-photo">
+
+          <img
+            src="${item.img}"
+            alt="${item.name}"
+            loading="lazy"
+            onerror="this.style.opacity='.25';this.alt='Foto ${item.name} belum tersedia'">
+
+        </div>
+
+        <div class="card-content">
+
+          <h3>${item.name}</h3>
+
+          <span class="price">
+            ${formatRupiah(item.price)}
+          </span>
+
+          <div class="card-foot">
+            <span>PESAN SEKARANG</span>
+            <span class="card-arrow">→</span>
+          </div>
+
+        </div>
+
+      </article>
+
+    `).join("");
+
+
+  /* EVENT KLIK SEMUA MENU */
+
+  document.querySelectorAll(".menu-card").forEach(card => {
+
+    const choose = () => {
+
+      selectMenu(
+        card.dataset.name,
+        card.dataset.price
+      );
+
+    };
+
+    card.addEventListener("click",choose);
+
+    card.addEventListener("keydown",event => {
+
+      if(
+        event.key === "Enter" ||
+        event.key === " "
+      ) {
+
+        event.preventDefault();
+        choose();
+
+      }
+
+    });
+
+  });
+
+  observeReveals();
+
+}
+
+/* WHATSAPP */
+
+function sendWhatsApp(phone,contactName) {
+
+  const message =
+    `Halo ${contactName} dari Waroenk Ijo 👋\n\nSaya ingin bertanya tentang menu dan pemesanan. Mohon info lebih lanjut ya. Terima kasih 🙏`;
+
+  window.open(
+    `https://wa.me/${phone}?text=${encodeURIComponent(message)}`,
+    "_blank",
+    "noopener"
+  );
+
+}
+
+/* MOBILE NAVIGATION */
+
+const menuToggle =
+document.getElementById("menuToggle");
+
+const navLinks =
+document.getElementById("navLinks");
+
+menuToggle.addEventListener("click",() => {
+
+  const isOpen =
+    navLinks.classList.toggle("open");
+
+  menuToggle.setAttribute(
+    "aria-expanded",
+    String(isOpen)
+  );
+
+  menuToggle.textContent =
+    isOpen ? "×" : "☰";
+
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+
+  link.addEventListener("click",() => {
+
+    navLinks.classList.remove("open");
+
+    menuToggle.setAttribute(
+      "aria-expanded",
+      "false"
+    );
+
+    menuToggle.textContent = "☰";
+
+  });
+
+});
+
+/* TOMBOL WHATSAPP */
+
+document.querySelectorAll(".wa-button").forEach(button => {
+
+  button.addEventListener("click",() => {
+
+    sendWhatsApp(
+      button.dataset.phone,
+      button.dataset.name
+    );
+
+  });
+
+});
+
+/* BANNER CAROUSEL */
+
+const slidesEl =
+document.getElementById("slides");
+
+const slideItems =
+[...document.querySelectorAll(".slide")];
+
+const dotsEl =
+document.getElementById("dots");
+
+let activeSlide = 0;
+let carouselTimer;
+
+slideItems.forEach((_,index) => {
+
+  const dot =
+    document.createElement("button");
+
+  dot.className = "dot";
+
+  dot.setAttribute(
+    "aria-label",
+    `Tampilkan banner ${index+1}`
+  );
+
+  dot.addEventListener("click",() => {
+
+    showSlide(index);
+
+  });
+
+  dotsEl.appendChild(dot);
+
+});
+
+function showSlide(index) {
+
+  activeSlide =
+    (index + slideItems.length) % slideItems.length;
+
+  slidesEl.style.transform =
+    `translateX(-${activeSlide*100}%)`;
+
+  [...dotsEl.children].forEach((dot,i) => {
+
+    dot.classList.toggle(
+      "active",
+      i === activeSlide
+    );
+
+  });
+
+}
+
+function startCarousel() {
+
+  clearInterval(carouselTimer);
+
+  if (
+    !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    && slideItems.length > 1
+  ) {
+
+    carouselTimer = setInterval(() => {
+
+      showSlide(activeSlide+1);
+
+    },4000);
+
+  }
+
+}
+
+document.getElementById("prevSlide")
+.addEventListener("click",() => {
+
+  showSlide(activeSlide-1);
+
+});
+
+document.getElementById("nextSlide")
+.addEventListener("click",() => {
+
+  showSlide(activeSlide+1);
+
+});
+
+/* SWIPE BANNER */
+
+let touchStartX = 0;
+
+const carousel =
+document.getElementById("carousel");
+
+carousel.addEventListener("touchstart",event => {
+
+  touchStartX =
+    event.changedTouches[0].clientX;
+
+},{passive:true});
+
+carousel.addEventListener("touchend",event => {
+
+  const difference =
+    event.changedTouches[0].clientX-touchStartX;
+
+  if(Math.abs(difference)>45) {
+
+    showSlide(
+      activeSlide+(difference<0?1:-1)
+    );
+
+  }
+
+},{passive:true});
+
+showSlide(0);
+startCarousel();
+
+/* HEADER SCROLL */
+
+const header =
+document.querySelector(".site-header");
+
+const onScroll = () => {
+
+  header.classList.toggle(
+    "scrolled",
+    window.scrollY>8
+  );
+
+};
+
+window.addEventListener(
+  "scroll",
+  onScroll,
+  {passive:true}
+);
+
+onScroll();
+
+/* SCROLL REVEAL */
+
+let revealObserver;
+
+function observeReveals() {
+
+  const pending =
+    document.querySelectorAll(".reveal:not(.visible)");
+
+  if(!("IntersectionObserver" in window)) {
+
+    pending.forEach(element => {
+
+      element.classList.add("visible");
+
+    });
+
+    return;
+
+  }
+
+  if(!revealObserver) {
+
+    revealObserver = new IntersectionObserver(entries => {
+
+      entries.forEach(entry => {
+
+        if(entry.isIntersecting) {
+
+          entry.target.classList.add("visible");
+
+          revealObserver.unobserve(entry.target);
+
+        }
+
+      });
+
+    },{
+      threshold:.10,
+      rootMargin:"0px 0px -35px 0px"
+    });
+
+  }
+
+  pending.forEach(element => {
+
+    revealObserver.observe(element);
+
+  });
+
+}
+
+/* JALANKAN WEBSITE */
+
+renderMenus();
+observeReveals();
+
+</script>
+
+</body>
+</html>
